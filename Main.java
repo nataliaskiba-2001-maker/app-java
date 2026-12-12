@@ -1,9 +1,9 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.print("Hello and welcome!");
+        String[] imiona = {"Piotr", "Anna", "Jan", "Leszek"};
 
-        for (int i = 1; i <= 15; i++) {
-            System.out.println("i = " + i);
+        for (int i = 0; i < imiona.length; i++) {
+            System.out.println((i + 1) + ". " + imiona[i]);
         }
     }
 }
